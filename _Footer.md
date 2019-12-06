@@ -1,0 +1,1 @@
+SeqCVIBE for interactive analysis, exploration and visualization of RNA-Seq data
