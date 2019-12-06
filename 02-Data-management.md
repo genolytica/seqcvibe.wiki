@@ -52,15 +52,14 @@ have to **Clear dataset** and start over again.
 Sessions
 --------
 
-Bookmark's purpose is quite straight-forward. It places a bookmark in every tab
+Sessions purpose is quite straight-forward. A bookmark is placed in every tab
 and every visualization of the current status of SeqCVIBE, and allows for easy
-restore to that checkpoint at anytime. In other words it generates a save
-screenshot which can be loaded by any user of the group. At the end of the
-analysis the user has to enter a name for the bookmark and click the 'Add
-Bookmark' button. Then the bookmark will be added to the list of available
-bookmarks and any user will have the ability to restore it to its current state
-by clicking on the relevant URL. After the bookmarked state is fully loaded,
-users can make additional changes and save the analysis on top of the previous
-bookmark.
+restore to that checkpoint at anytime. In other words it generates a snapshot
+which can be loaded by any user of the group. At the end of the analysis the 
+user has to enter a name for the bookmark and click the **Add session** button. 
+Then the session will be added to the list of available sessions and the user 
+will have the ability to restore it to its current state by clicking on the 
+relevant link. After the bookmarked state is fully loaded, users can make 
+additional changes and save the analysis on top of the previous session.
 
 ![](https://drive.google.com/uc?id=1LT-KRCDldNahzeKwy4RHeo40ETcVlmrh)
